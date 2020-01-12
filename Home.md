@@ -1,0 +1,1 @@
+Welcome to the Sighduk wiki! To get started, view our website at [iwatchtvin.space](https://iwatchtvin.space)!
