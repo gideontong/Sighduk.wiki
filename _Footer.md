@@ -1,1 +1,1 @@
-© 2020 Sighduk by Gideon Tong, Brian Lam, and Lillian Won
+© 2020 [Sighduk](https://iwatchtvin.space) by [Gideon Tong](https://www.github.com/gideontong), [Brian Lam](https://github.com/Brooseidon), and [Lillian Won](https://github.com/lilwon)
