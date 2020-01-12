@@ -1,1 +1,1 @@
-Sighduk ©2020 by Gideon Tong, Brian Lam, and Lillian Won
+© 2020 Sighduk by Gideon Tong, Brian Lam, and Lillian Won
